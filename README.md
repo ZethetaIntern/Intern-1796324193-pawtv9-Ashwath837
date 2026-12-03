@@ -1,1 +1,2 @@
 Live link - https://www.figma.com/design/5fpd9LSP63vKlWUb0MaPKy/Adaptive-Risk-Monitoring-Dashboard-%E2%80%93-Zetheta?node-id=1-3&t=CAaePdICZLpD9Koe-1
+Prototype link - https://www.figma.com/proto/5fpd9LSP63vKlWUb0MaPKy/Adaptive-Risk-Monitoring-Dashboard-%E2%80%93-Zetheta?node-id=104-161&t=Z8dwUxRl6bKC93Yr-1&scaling=min-zoom&content-scaling=fixed&page-id=1%3A7&starting-point-node-id=104%3A161&show-proto-sidebar=1
